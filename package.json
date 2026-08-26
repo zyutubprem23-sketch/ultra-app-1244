@@ -1,0 +1,13 @@
+{
+  "name": "random-project",
+  "version": "1.0.0",
+  "description": "Auto-generated random project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["random", "auto-generated"],
+  "author": "",
+  "license": "MIT"
+}
